@@ -1,0 +1,46 @@
+{
+  "name": "@elizaos/plugin-mem0",
+  "description": "Persistent long-term memory for ElizaOS agents via Mem0 API — auto-recall, auto-capture, remember/recall/forget",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "module": "dist/src/index.js",
+  "types": "dist/index.d.ts",
+  "keywords": [
+    "elizaos",
+    "plugin",
+    "mem0",
+    "memory",
+    "long-term-memory",
+    "persistent-memory",
+    "recall",
+    "semantic-search"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NewSoulOnTheBlock/plugin-mem0"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/src/index.js"
+      }
+    }
+  },
+  "files": ["dist"],
+  "dependencies": {
+    "@elizaos/core": "^1.7.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
